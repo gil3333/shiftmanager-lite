@@ -1,0 +1,297 @@
+/* מרכז את כל האפליקציה לרוחב קבוע */
+.container {
+    width: 100%;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.appMain {
+    padding: 28px 0;
+}
+
+/* כרטיסים */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.cardHeader {
+    padding: 18px 18px 0 18px;
+}
+
+.cardTitle {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.cardSub {
+    margin: 6px 0 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.cardBody {
+    padding: 18px;
+}
+
+/* טפסים */
+.field {
+    display: grid;
+    gap: 6px;
+}
+
+.label {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.input,
+.select {
+    height: 42px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 0 12px;
+    background: #fff;
+    outline: none;
+}
+
+.input:focus,
+.select:focus {
+    border-color: #111827;
+    box-shadow: 0 0 0 3px rgba(17, 24, 39, .12);
+}
+
+.row {
+    display: grid;
+    gap: 12px;
+}
+
+@media (min-width: 640px) {
+    .row2 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .row3 {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* כפתורים */
+.btn {
+    height: 42px;
+    border: 0;
+    border-radius: 12px;
+    padding: 0 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btnPrimary {
+    background: #111827;
+    color: #fff;
+}
+
+.btnPrimary:hover {
+    background: #0b1220;
+}
+
+.btnGhost {
+    background: #fff;
+    border: 1px solid var(--border);
+}
+
+.btnGhost:hover {
+    background: #f9fafb;
+}
+
+.alert {
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid;
+}
+
+.alertError {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #991b1b;
+}
+
+.alertSuccess {
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+    color: #065f46;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid var(--border);
+    background: rgba(255, 255, 255, .85);
+    backdrop-filter: blur(10px);
+}
+
+.navbarInner {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand {
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.brand span {
+    color: var(--muted);
+    font-weight: 800;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    max-width: 55vw;
+}
+
+.tab {
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    color: #374151;
+}
+
+.tab:hover {
+    background: #fff;
+    border-color: var(--border);
+}
+
+.tabActive {
+    background: #111827;
+    color: #fff;
+}
+
+.userPill {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 6px 10px;
+    background: #fff;
+}
+
+.role {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 8px;
+    border-radius: 999px;
+    background: #f3f4f6;
+}
+
+@media (min-width: 640px) {
+    .userPill {
+        display: flex;
+    }
+}
+
+/* table */
+.tableWrap {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table th {
+    text-align: left;
+    color: var(--muted);
+    font-weight: 800;
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+.table tr:hover td {
+    background: #fafafa;
+}
+
+/* badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    height: 26px;
+    padding: 0 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 900;
+    border: 1px solid var(--border);
+    background: #f3f4f6;
+}
+
+.badgeGreen {
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+    color: #065f46;
+}
+
+.badgeRed {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #991b1b;
+}
+
+.badgeBlue {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1e3a8a;
+}
+
+.badgeYellow {
+    background: #fffbeb;
+    border-color: #fde68a;
+    color: #92400e;
+}
+
+/* toolbar */
+.toolbar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.spacer {
+    flex: 1;
+}
+
+/* empty */
+.empty {
+    padding: 18px;
+    border: 1px dashed var(--border);
+    border-radius: 14px;
+    color: var(--muted);
+    background: #fff;
+}
